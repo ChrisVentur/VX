@@ -1,0 +1,52 @@
+:root { --crimson-dark: #5e141c; --crimson-main: #8f1d2c; --crimson-light: #b52b3d; --cream: #fbf6ee; --cream-edge: #efe5d5; --accent-rose: #c95b6c; --accent-teal: #2e8b84; --green-screen: #00ff00; --ink: #241718; } * { box-sizing: border-box; margin: 0; padding: 0; } body { background-color: #191112; color: var(--ink); font-family: 'Montserrat', sans-serif; min-height: 100vh; overflow-x: hidden; } .stage { min-height: 100vh; width: 100%; display: none; justify-content: center; align-items: center; } .stage.active { display: flex; } /* --- SOBRE --- */ .envelope-scene { position: relative;
+width: min(90vw, 360px); height: min(90vw, 360px); display: flex; justify-content: center; align-items: center; } .envelope-body { position: relative; width: 100%; height: 100%; background: linear-gradient(160deg, var(--crimson-light), var(--crimson-main) 55%, var(--crimson-dark)); border-radius: 10px; box-shadow: 0 22px 45px rgba(0, 0, 0, 0.55); border: 2px solid rgba(251, 246, 238, 0.25); overflow: hidden; } /* Marcadores temporales en verde puro */ .green-screen-slot { background-color: var(--green-screen); color: #000000; font-weight: 700; font-size: 0.7rem; letter-spacing: 0.5px; display: flex; justify-content: center; align-items: center; text-align: center; z-index: 4; } .ribbon-slot { position: absolute; top: 50%; left: 0; width: 100%; height: 54px; transform: translateY(-50%); border-top: 2px solid rgba(0, 0, 0, 0.25); border-bottom: 2px solid rgba(0, 0, 0, 0.25); transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.45s ease; } .envelope-scene.releasing .ribbon-slot { transform: translate(115%, 90px) rotate(18deg);
+opacity: 0; } .corner-slot { position: absolute; width: 72px; height: 72px; font-size: 0.65rem; opacity: 0.92; } .top-left { top: 10px; left: 10px; border-radius: 6px; } .top-right { top: 10px; right: 10px; border-radius: 6px; } .flap { position: absolute; left: 0; width: 100%; height: 50%; background: linear-gradient(180deg, #9e2232, #6d1621); z-index: 3; transition: transform 0.75s cubic-bezier(0.4, 0, 0.2, 1) 0.25s, opacity 0.6s ease 0.45s; } .flap-top { top: 0; clip-path: polygon(0 0, 100% 0, 50% 85%); transform-origin: top center; } .flap-bottom { bottom: 0; clip-path: polygon(50% 15%, 0 100%, 100% 100%); transform-origin: bottom center; } .envelope-scene.releasing .flap-top { transform: rotateX(160deg);
+opacity: 0.25;
+}
+.envelope-scene.releasing .flap-bottom {
+transform: rotateX(-160deg);
+opacity: 0.25;
+}
+.release-btn {
+position: absolute;
+bottom: -64px;
+left: 50%;
+transform: translateX(-50%);
+background-color: var(--cream);
+color: var(--ink);
+border: none;
+padding: 12px 26px;
+border-radius: 999px;
+font-family: 'Cinzel', serif;
+font-weight: 700;
+font-size: 0.9rem;
+letter-spacing: 1px;
+cursor: pointer;
+box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+transition: transform 0.2s ease, opacity 0.3s ease;
+z-index: 10;
+}
+.release-btn:hover {
+transform: translateX(-50%) scale(1.04);
+}
+.envelope-scene.releasing .release-btn {
+opacity: 0;
+pointer-events: none;
+}
+.envelope-scene.exit-stage {
+transform: scale(0.92) translateY(-24px);
+opacity: 0;
+transition: transform 0.55s ease, opacity 0.55s ease;
+}
+/* --- ESCENA DE DIAPOSITIVAS (ESTILO CARTA CON TEXTURA Y MARGEN) ---
+*/
+.slides-stage {
+position: relative;
+background-color: var(--cream-edge);
+background-image: radial-gradient(rgba(36, 23, 24, 0.05) 1px, transparent 0); background-size: 16px 16px; padding: clamp(16px, 4vw, 36px); overflow: hidden; } .card-slide { position: relative; display: none; width: 100%; max-width: 560px; min-height: calc(100vh - clamp(32px, 8vw, 72px)); background-color: var(--cream); /* Textura sutil tipo papel artesanal */ background-image: radial-gradient(rgba(143, 29, 44, 0.03) 1px, transparent 0), linear-gradient(180deg, rgba(255, 255, 255, 0.45), rgba(239, 229, 213, 0.35)); background-size: 12px 12px, 100% 100%; border: 2px solid rgba(46, 139, 132, 0.28); box-shadow: 0 18px 40px rgba(36, 23, 24, 0.16), inset 0 0 28px rgba(143, 29, 44, 0.05); padding: 94px 24px 94px; justify-content: center; align-items: center; } .card-slide.active { display: flex; } /* Marcadores en verde puro para los arcos superior e inferior */ .arch-slot { position: absolute; left: 16px; right: 16px; height: 58px; border-radius: 10px; z-index: 2; } .arch-top { top: 16px; } .arch-bottom {
+bottom: 16px; } /* Huecos en verde puro para fotos reales */ .photo-slot { margin: 14px auto 18px; border-radius: 12px; border: 2px dashed rgba(0, 0, 0, 0.35); overflow: hidden; } .photo-portrait { width: 160px; height: 200px; } .photo-landscape { width: min(100%, 280px); height: 155px; } .slide-inner { position: relative; z-index: 3; width: 100%; text-align: center; } .slide-header-bar { display: flex; justify-content: center; align-items: center; gap: 12px; margin-bottom: 10px; } .slide-counter { font-family: 'Cinzel', serif; font-size: 0.78rem; font-weight: 700; letter-spacing: 2px; color: var(--crimson-main); background: rgba(143, 29, 44, 0.08); padding: 4px 12px; border-radius: 999px; } .quick-home-btn {
+padding: 4px 12px !important; font-size: 0.72rem !important; } .slide-tag { display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--accent-teal); margin-bottom: 6px; } .slide-title { font-family: 'Cinzel', serif; font-size: clamp(1.8rem, 5vw, 2.5rem); color: var(--ink); margin-bottom: 10px; } .script-title { font-family: 'Great Vibes', cursive; font-size: clamp(3rem, 9vw, 4.2rem); font-weight: 400; color: var(--accent-rose); line-height: 1.05; } .slide-note { font-size: 0.9rem; color: #5a4648; margin-bottom: 24px; } /* Botones con nombre de la diapositiva destino */ .slide-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; } .nav-btn { background-color: var(--cream); color: var(--ink); border: 1.5px solid var(--accent-teal); padding: 10px 16px;
+border-radius: 999px; font-family: 'Montserrat', sans-serif; font-size: 0.82rem; font-weight: 600; cursor: pointer; transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s ease; } .nav-btn:hover { background-color: var(--accent-teal); color: var(--cream); transform: translateY(-1px); } /* --- TRANSICIÓN ESTILO CARRETE ANTIGUO (3 SEGUNDOS) --- */ .reel-transition { position: fixed; inset: 0; z-index: 50; pointer-events: none; opacity: 0; visibility: hidden; background-color: #141110; display: flex; justify-content: center; align-items: center; overflow: hidden; } /* Viñeta oscura de proyector vintage */ .reel-vignette { position: absolute; inset: 0; background: radial-gradient(circle at center, transparent 42%, rgba(0, 0, 0, 0.88) 100%); z-index: 2; } /* Líneas verticales sutiles de película antigua */ .reel-scratches { position: absolute; inset: 0; background: repeating-linear-gradient( 90deg, transparent 0px, transparent 38px, rgba(251, 246, 238, 0.05) 39px,
+transparent 40px ); z-index: 2; } /* Perforaciones laterales simulando tira de carrete */ .reel-transition::before, .reel-transition::after { content: ""; position: absolute; top: 0; bottom: 0; width: 20px; background-image: repeating-linear-gradient( to bottom, transparent 0px, transparent 12px, var(--cream) 12px, var(--cream) 25px, transparent 25px, transparent 38px ); opacity: 0.88; z-index: 3; } .reel-transition::before { left: 8px; } .reel-transition::after { right: 8px; } .film-strip { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 20px; transform: translateY(45%); } .film-frame { background-color: #26201d; color: var(--cream); border: 2px solid rgba(251, 246, 238, 0.35); border-radius: 6px;
+padding: 22px 34px; font-family: 'Cinzel', serif; letter-spacing: 3px; font-size: 1rem; text-align: center; box-shadow: 0 0 20px rgba(0, 0, 0, 0.5); } .reel-transition.playing { opacity: 1; visibility: visible; animation: reelFlash 3s ease-in-out forwards; } .reel-transition.playing .film-strip { animation: reelScroll 3s cubic-bezier(0.25, 0.85, 0.35, 1) forwards; } .reel-transition.playing .reel-scratches { animation: filmFlicker 0.25s steps(2) infinite; } @keyframes reelScroll { 0% { transform: translateY(55%) scale(1.03); } 50% { transform: translateY(0%) scale(1); } 100% { transform: translateY(-55%) scale(1.03); } } @keyframes reelFlash { 0% { opacity: 0; } 10% { opacity: 0.97; } 90% { opacity: 0.97; } 100% { opacity: 0; } }
+@keyframes filmFlicker { 0% { transform: translateX(0px); opacity: 0.75; } 50% { transform: translateX(2px); opacity: 1; } 100% { transform: translateX(-1px); opacity: 0.85; } }
