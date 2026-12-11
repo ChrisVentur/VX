@@ -1,30 +1,167 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,
-initial-scale=1.0">
-<title>Mis XV Años</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link
-href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&fam
-ily=Great+Vibes&family=Montserrat:wght@400;600&display=swap"
-rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-</head>
-<body>
-<!-- PANTALLA 1: EL SOBRE -->
-<section id="envelope-stage" class="stage active">
-<div class="envelope-scene" id="envelope-scene">
-<div class="envelope-body">
-<div id="ribbon-slot" class="green-screen-slot ribbon-slot"
-title="Aquí irá la imagen del listón">
-<span>PANTALLA VERDE: LISTÓN</span>
-</div>
-<div class="green-screen-slot corner-slot
-top-left"><span>VERDE</span></div> <div class="green-screen-slot corner-slot top-right"><span>VERDE</span></div> </div> <div class="flap flap-top"></div> <div class="flap flap-bottom"></div> <button id="release-btn" class="release-btn" type="button"> Soltar y abrir </button> </div> </section> <!-- PANTALLA 2: DIAPOSITIVAS CON ESTILO DE CARTA --> <section id="slides-stage" class="stage slides-stage"> <!-- OVERLAY DE TRANSICIÓN ESTILO CARRETE ANTIGUO (3 SEGUNDOS) --> <div id="reel-transition" class="reel-transition" aria-hidden="true"> <div class="reel-vignette"></div> <div class="reel-scratches"></div> <div class="film-strip"> <div class="film-frame">• CARRETE •</div> <div class="film-frame">MIS XV AÑOS</div> <div class="film-frame">• RECUERDOS •</div> <div class="film-frame">MIS XV AÑOS</div> <div class="film-frame">• CARRETE •</div> </div> </div> <!-- DIAPOSITIVA 1: PORTADA --> <article class="card-slide active" data-slide="portada"> <div class="green-screen-slot arch-slot arch-top" title="Aquí irá el arco/adorno superior"> <span>PANTALLA VERDE: ARCO SUPERIOR</span> </div> <div class="green-screen-slot arch-slot arch-bottom" title="Aquí irá el arco/adorno inferior"> <span>PANTALLA VERDE: ARCO INFERIOR</span> </div> <div class="slide-inner"> <div class="slide-header-bar"> <span class="slide-counter">01 / 05</span> </div> <span class="slide-tag">Diapositiva 1</span> <h1 class="slide-title script-title">Portada</h1> <!-- Marcador en verde puro para foto principal -->
-<div class="green-screen-slot photo-slot photo-portrait" title="Aquí irá la foto principal"> <span>PANTALLA VERDE: FOTO PORTADA</span> </div> <p class="slide-note">Espacio listo para el nombre y presentación.</p> <nav class="slide-nav"> <button type="button" class="nav-btn" data-target="ceremonia">Ir a: Ceremonia</button> <button type="button" class="nav-btn" data-target="recepcion">Ir a: Recepción</button> <button type="button" class="nav-btn" data-target="confirmar">Ir a: Confirmar</button> </nav> </div> </article> <!-- DIAPOSITIVA 2: CEREMONIA --> <article class="card-slide" data-slide="ceremonia"> <div class="green-screen-slot arch-slot arch-top"><span>PANTALLA VERDE: ARCO</span></div> <div class="green-screen-slot arch-slot arch-bottom"><span>PANTALLA VERDE: ARCO</span></div> <div class="slide-inner"> <div class="slide-header-bar"> <span class="slide-counter">02 / 05</span> <button type="button" class="quick-home-btn nav-btn" data-target="portada">Inicio</button> </div> <span class="slide-tag">Diapositiva 2</span> <h2 class="slide-title">Ceremonia</h2> <p class="slide-note">Espacio en blanco listo para los datos y ubicación de la ceremonia.</p> <nav class="slide-nav"> <button type="button" class="nav-btn" data-target="portada">Ir a: Portada</button> <button type="button" class="nav-btn" data-target="recepcion">Ir a: Recepción</button> <button type="button" class="nav-btn" data-target="detalles">Ir a: Detalles</button> </nav> </div> </article>
-<!-- DIAPOSITIVA 3: RECEPCIÓN --> <article class="card-slide" data-slide="recepcion"> <div class="green-screen-slot arch-slot arch-top"><span>PANTALLA VERDE: ARCO</span></div> <div class="green-screen-slot arch-slot arch-bottom"><span>PANTALLA VERDE: ARCO</span></div> <div class="slide-inner"> <div class="slide-header-bar"> <span class="slide-counter">03 / 05</span> <button type="button" class="quick-home-btn nav-btn" data-target="portada">Inicio</button> </div> <span class="slide-tag">Diapositiva 3</span> <h2 class="slide-title">Recepción</h2> <p class="slide-note">Espacio en blanco listo para los datos y ubicación de la fiesta.</p> <nav class="slide-nav"> <button type="button" class="nav-btn" data-target="ceremonia">Ir a: Ceremonia</button> <button type="button" class="nav-btn" data-target="detalles">Ir a: Detalles</button> <button type="button" class="nav-btn" data-target="confirmar">Ir a: Confirmar</button> </nav> </div> </article> <!-- DIAPOSITIVA 4: DETALLES --> <article class="card-slide" data-slide="detalles"> <div class="green-screen-slot arch-slot arch-top"><span>PANTALLA VERDE: ARCO</span></div> <div class="green-screen-slot arch-slot arch-bottom"><span>PANTALLA VERDE: ARCO</span></div> <div class="slide-inner"> <div class="slide-header-bar"> <span class="slide-counter">04 / 05</span> <button type="button" class="quick-home-btn nav-btn" data-target="portada">Inicio</button> </div> <span class="slide-tag">Diapositiva 4</span> <h2 class="slide-title">Detalles</h2> <!-- Marcador en verde puro para foto/galería --> <div class="green-screen-slot photo-slot photo-landscape" title="Aquí irá una foto real">
-<span>PANTALLA VERDE: FOTO DETALLES</span> </div> <p class="slide-note">Espacio en blanco listo para vestimenta, regalos o recuerdos.</p> <nav class="slide-nav"> <button type="button" class="nav-btn" data-target="recepcion">Ir a: Recepción</button> <button type="button" class="nav-btn" data-target="confirmar">Ir a: Confirmar</button> <button type="button" class="nav-btn" data-target="portada">Ir a: Portada</button> </nav> </div> </article> <!-- DIAPOSITIVA 5: CONFIRMAR --> <article class="card-slide" data-slide="confirmar"> <div class="green-screen-slot arch-slot arch-top"><span>PANTALLA VERDE: ARCO</span></div> <div class="green-screen-slot arch-slot arch-bottom"><span>PANTALLA VERDE: ARCO</span></div> <div class="slide-inner"> <div class="slide-header-bar"> <span class="slide-counter">05 / 05</span> <button type="button" class="quick-home-btn nav-btn" data-target="portada">Inicio</button> </div> <span class="slide-tag">Diapositiva 5</span> <h2 class="slide-title">Confirmar</h2> <p class="slide-note">Espacio en blanco listo para la confirmación de asistencia.</p> <nav class="slide-nav"> <button type="button" class="nav-btn" data-target="detalles">Ir a: Detalles</button> <button type="button" class="nav-btn" data-target="portada">Ir a: Portada</button> <button type="button" id="reset-btn" class="nav-btn">Volver al sobre</button> </nav> </div> </article> </section>
-<script src="script.js"></script> </body> </html>
+<!DOCTYPE html> 
+<html lang="es"> 
+<head> 
+	<meta charset="UTF-8"> 
+	<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+	<title>Mis XV Años</title> 
+	<link rel="preconnect" href="https://fonts.googleapis.com"> 
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> 
+	<link href="https://fonts.googleapis.comcss2?family=Cinzel:wght@600;700&family=Great+Vibes&family=Montserrat:wght@400;600&display=swap" rel="stylesheet"> 
+	<link rel="stylesheet" href="styles.css"> 
+</head> 
+<body> 
+	<!-- PANTALLA 1: EL SOBRE --> 
+	<section id="envelope-stage" class="stage active"> 
+		<div class="envelope-scene" id="envelope-scene"> 
+			<div class="envelope-body"> 
+				<!-- Listón central --> 
+				<div id="ribbon-slot" class="media-slot ribbon-slot"> 
+					<img src="img/liston.png" alt="Listón decorativo" class="slot-img img-contain"> 
+				</div> 
+				<!-- Adorno superior derecho --> 
+				<div class="media-slot corner-slot top-right"> 
+					<img src="img/ave.png" alt="Adorno de esquina" class="slot-img img-contain"> 
+				</div>
+			</div> 
+			<div class="flap flap-top"></div> 
+			<div class="flap flap-bottom"></div> 
+			<button id="release-btn" class="release-btn" type="button"> Soltar y abrir </button> 
+		</div> 
+	</section> 
+	<!-- PANTALLA 2: DIAPOSITIVAS CON ESTILO DE CARTA --> 
+	<section id="slides-stage" class="stage slides-stage"> 
+		<!-- OVERLAY DE TRANSICIÓN ESTILO CARRETE ANTIGUO (3 SEGUNDOS) --> 
+		<div id="reel-transition" class="reel-transition" aria-hidden="true"> 
+			<div class="reel-vignette"></div> <div class="reel-scratches"></div> 
+			<div class="film-strip"> 
+				<div class="film-frame">CARRETE</div> 
+				<div class="film-frame">MIS XV AÑOS</div> 
+				<div class="film-frame">RECUERDOS</div> 
+				<div class="film-frame">MIS XV AÑOS</div> 
+				<div class="film-frame">CARRETE</div> 
+			</div> 
+		</div> 
+		<!-- DIAPOSITIVA 1: PORTADA -->
+		 <article class="card-slide active" data-slide="portada"> 
+		 	<div class="media-slot arch-slot arch-top"> 
+		 		<img src="img/liston1.png" alt="" class="slot-img img-contain"> 
+		 	</div> 
+		 	<div class="media-slot arch-slot arch-bottom"> 
+		 		<img src="img/liston1.png" alt="" class="slot-img img-contain"> </div> 
+		 		<div class="slide-inner"> 
+		 			<div class="slide-header-bar"> 
+		 				<span class="slide-counter">01 / 05</span> 
+		 			</div> 
+		 			<span class="slide-tag">Diapositiva 1</span> 
+		 			<h1 class="slide-title script-title">Portada</h1> 
+		 			<!-- Foto principal --> 
+		 			<div class="media-slot photo-slot photo-portrait"> 
+		 				<img src="img/corazon.png" alt="Foto de portada" class="slot-img img-cover"> 
+		 			</div>
+<p class="slide-note">Espacio listo para el nombre y presentación.</p> 
+<nav class="slide-nav"> 
+	<button type="button" class="nav-btn" data-target="ceremonia">Ir a: Ceremonia</button> 
+	<button type="button" class="nav-btn" data-target="recepcion">Ir a: Recepción</button> 
+	<button type="button" class="nav-btn" data-target="confirmar">Ir a: Confirmar</button> 
+</nav> 
+</div> 
+</article> 
+<!-- DIAPOSITIVA 2: CEREMONIA --> 
+<article class="card-slide" data-slide="ceremonia"> 
+	<div class="media-slot arch-slot arch-top"> 
+		<img src="img/liston1.png" alt="" class="slot-img img-contain"> 
+	</div> 
+	<div class="media-slot arch-slot arch-bottom"> 
+		<img src="img/liston1.png" alt="" class="slot-img img-contain"> 
+	</div> <div class="slide-inner"> 
+		<div class="slide-header-bar"> 
+			<span class="slide-counter">02 / 05</span> 
+			<button type="button" class="quick-home-btn nav-btn" data-target="portada">Inicio</button> 
+		</div> 
+		<span class="slide-tag">Diapositiva 2</span> 
+		<h2 class="slide-title">Ceremonia</h2> 
+		<p class="slide-note">Espacio en blanco listo para los datos y ubicación de la ceremonia.</p> 
+		<nav class="slide-nav"> 
+			<button type="button" class="nav-btn" data-target="portada">Ir a: Portada</button> 
+			<button type="button" class="nav-btn" data-target="recepcion">Ir a: Recepción</button> 
+			<button type="button" class="nav-btn" data-target="detalles">Ir a: Detalles</button> 
+		</nav> 
+	</div> 
+</article> 
+<!-- DIAPOSITIVA 3: RECEPCIÓN --> 
+<article class="card-slide" data-slide="recepcion"> 
+	<div class="media-slot arch-slot arch-top"> 
+		<img src="img/liston1.png" alt="" class="slot-img img-contain"> 
+	</div> 
+	<div class="media-slot arch-slot arch-bottom"> 
+		<img src="img/liston1.png" alt="" class="slot-img img-contain"> 
+	</div> 
+	<div class="slide-inner">
+		<div class="slide-header-bar"> 
+			<span class="slide-counter">03 / 05</span> 
+			<button type="button" class="quick-home-btn nav-btn" data-target="portada">Inicio</button> 
+		</div> 
+		<span class="slide-tag">Diapositiva 3</span> 
+		<h2 class="slide-title">Recepción</h2> 
+		<p class="slide-note">Espacio en blanco listo para los datos y ubicación de la fiesta.</p> 
+		<nav class="slide-nav"> 
+			<button type="button" class="nav-btn" data-target="ceremonia">Ir a: Ceremonia</button> 
+			<button type="button" class="nav-btn" data-target="detalles">Ir a: Detalles</button> 
+			<button type="button" class="nav-btn" data-target="confirmar">Ir a: Confirmar</button> 
+		</nav> 
+	</div> 
+</article> 
+<!-- DIAPOSITIVA 4: DETALLES --> 
+<article class="card-slide" data-slide="detalles"> 
+	<div class="media-slot arch-slot arch-top"> 
+		<img src="img/liston1.png" alt="" class="slot-img img-contain"> 
+	</div> 
+	<div class="media-slot arch-slot arch-bottom"> 
+		<img src="img/liston1.png" alt="" class="slot-img img-contain"> 
+	</div> 
+	<div class="slide-inner"> 
+		<div class="slide-header-bar"> 
+			<span class="slide-counter">04 / 05</span> 
+			<button type="button" class="quick-home-btn nav-btn" data-target="portada">Inicio</button> 
+		</div> 
+		<span class="slide-tag">Diapositiva 4</span> 
+		<h2 class="slide-title">Detalles</h2>
+		 <!-- Foto secundaria / galería --> 
+		 <div class="media-slot photo-slot photo-landscape"> 
+		 	<img src="img/foto-detalles.jpg" alt="Foto de detalles" class="slot-img img-cover"> 
+		 </div> 
+		 <p class="slide-note">Espacio en blanco listo para vestimenta, regalos o recuerdos.</p> 
+		 <nav class="slide-nav"> 
+		 	<button type="button" class="nav-btn" data-target="recepcion">Ir a: Recepción</button> 
+		 	<button type="button" class="nav-btn" data-target="confirmar">Ir a: Confirmar</button> 
+		 	<button type="button" class="nav-btn" data-target="portada">Ir a: Portada</button> 
+		 </nav> 
+		</div>
+	</article> 
+	<!-- DIAPOSITIVA 5: CONFIRMAR --> 
+	<article class="card-slide" data-slide="confirmar"> 
+		<div class="media-slot arch-slot arch-top"> 
+			<img src="img/liston1.png" alt="" class="slot-img img-contain"> 
+		</div> 
+		<div class="media-slot arch-slot arch-bottom"> 
+			<img src="img/liston1.png" alt="" class="slot-img img-contain"> 
+		</div> <div class="slide-inner"> 
+			<div class="slide-header-bar"> 
+				<span class="slide-counter">05 / 05</span> 
+				<button type="button" class="quick-home-btn nav-btn" data-target="portada">Inicio</button> 
+			</div> 
+			<span class="slide-tag">Diapositiva 5</span> 
+			<h2 class="slide-title">Confirmar</h2> 
+			<p class="slide-note">Espacio en blanco listo para la confirmación de asistencia.</p> 
+			<nav class="slide-nav"> 
+				<button type="button" class="nav-btn" data-target="detalles">Ir a: Detalles</button> 
+				<button type="button" class="nav-btn" data-target="portada">Ir a: Portada</button> 
+				<button type="button" id="reset-btn" class="nav-btn">Volver al sobre</button> 
+			</nav> 
+		</div> 
+
+	</article> 
+</section> 
+<script src="script.js"></script> 
+</body> 
+</html>
